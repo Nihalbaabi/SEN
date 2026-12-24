@@ -1,0 +1,21 @@
+{
+  "type": "FeatureCollection",
+  "name": "unknown-zones-demo",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "unknown-south-data",
+        "name": "Unverified Area (No Data)",
+        "category": "UNKNOWN",
+        "short_label": "NO DATA",
+        "is_simulated": true,
+        "disclaimer": "DEMO DATA — Unverified region with no depth readings."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[76.7765, 8.6222], [76.7834, 8.6224], [76.7839, 8.6266], [76.7768, 8.6264], [76.7765, 8.6222]]]
+      }
+    }
+  ]
+}

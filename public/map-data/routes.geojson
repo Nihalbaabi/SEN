@@ -1,0 +1,50 @@
+{
+  "type": "FeatureCollection",
+  "name": "routes-demo",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "route-rec-west-fishing",
+        "name": "Recommended Demo Route",
+        "is_recommended": true,
+        "risk_level": "SAFE",
+        "is_simulated": true,
+        "disclaimer": "DEMO DATA — Simulated route for testing only. Not validated for real navigation."
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [76.7832, 8.6336],
+          [76.7804, 8.6343],
+          [76.7768, 8.6351],
+          [76.7722, 8.6359],
+          [76.7674, 8.6363],
+          [76.7625, 8.6365]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "route-alt-west-fishing",
+        "name": "Alternative Demo Route",
+        "is_recommended": false,
+        "risk_level": "CAUTION",
+        "is_simulated": true,
+        "disclaimer": "DEMO DATA — Simulated alternative route passing near a demo caution area."
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [76.7832, 8.6336],
+          [76.7801, 8.6311],
+          [76.7745, 8.6308],
+          [76.7689, 8.6327],
+          [76.7648, 8.6348],
+          [76.7625, 8.6365]
+        ]
+      }
+    }
+  ]
+}

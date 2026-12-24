@@ -1,0 +1,21 @@
+{
+  "type": "FeatureCollection",
+  "name": "restricted-zones-demo",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "restricted-work-zone",
+        "name": "Simulated Restricted Zone",
+        "category": "RESTRICTED",
+        "short_label": "RESTRICTED (DEMO)",
+        "is_simulated": true,
+        "disclaimer": "DEMO DATA — Placeholder boundary only."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[76.7640, 8.6400], [76.7686, 8.6402], [76.7688, 8.6433], [76.7641, 8.6432], [76.7640, 8.6400]]]
+      }
+    }
+  ]
+}

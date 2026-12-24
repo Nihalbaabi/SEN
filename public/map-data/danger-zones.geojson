@@ -1,0 +1,21 @@
+{
+  "type": "FeatureCollection",
+  "name": "danger-zones-demo",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "danger-north-shoal",
+        "name": "Simulated North Shoal Hazard",
+        "category": "DANGER",
+        "short_label": "DEMO DANGER",
+        "is_simulated": true,
+        "disclaimer": "DEMO DATA — Not real bathymetry."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[76.7812, 8.6368], [76.7852, 8.6366], [76.7858, 8.6398], [76.7819, 8.6401], [76.7812, 8.6368]]]
+      }
+    }
+  ]
+}

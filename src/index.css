@@ -1,0 +1,157 @@
+@import "tailwindcss";
+@import "maplibre-gl/dist/maplibre-gl.css";
+
+@theme {
+  --color-navy-950: #06101f;
+  --color-navy-900: #0a192f;
+  --color-navy-800: #112240;
+  --color-ocean-700: #0369a1;
+  --color-ocean-600: #0284c7;
+  --color-ocean-500: #0ea5e9;
+  --color-ocean-100: #e0f2fe;
+  --color-safe-700: #15803d;
+  --color-safe-600: #16a34a;
+  --color-safe-100: #dcfce7;
+  --color-caution-700: #b45309;
+  --color-caution-600: #d97706;
+  --color-caution-500: #f59e0b;
+  --color-caution-100: #fef3c7;
+  --color-danger-700: #b91c1c;
+  --color-danger-600: #dc2626;
+  --color-danger-100: #fee2e2;
+  --color-unknown-700: #334155;
+  --color-unknown-500: #64748b;
+  --color-unknown-200: #e2e8f0;
+  --font-sans: "Inter", "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    background-color: #f1f5f9;
+    color: #0f172a;
+    min-height: 100dvh;
+    overflow-x: hidden;
+  }
+
+  button,
+  a {
+    touch-action: manipulation;
+  }
+}
+
+/* Outdoor high-sunlight mode increases contrast and border weight */
+html.outdoor-contrast body {
+  background-color: #ffffff;
+  color: #020617;
+}
+
+html.outdoor-contrast .surface-card {
+  border-width: 2px;
+  border-color: #0f172a;
+  box-shadow: none;
+}
+
+/* MapLibre control polish for large fisherman-friendly touch targets */
+.maplibregl-ctrl-group button {
+  width: 40px !important;
+  height: 40px !important;
+}
+
+.maplibregl-ctrl-attrib {
+  font-size: 10px !important;
+  background-color: rgba(255, 255, 255, 0.88) !important;
+}
+
+/* Safe area padding for mobile bottom navigation */
+.pb-safe {
+  padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
+}
+
+/* Splash screen marine animations */
+@keyframes naviq-wave-slow {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes naviq-wave-fast {
+  0% {
+    transform: translateX(-50%);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
+
+@keyframes naviq-boat-bob {
+  0%, 100% {
+    transform: translateY(0) rotate(-2deg);
+  }
+  50% {
+    transform: translateY(-7px) rotate(2.5deg);
+  }
+}
+
+@keyframes naviq-sonar {
+  0% {
+    transform: scale(0.75);
+    opacity: 0.7;
+  }
+  100% {
+    transform: scale(1.65);
+    opacity: 0;
+  }
+}
+
+@keyframes naviq-progress {
+  0% {
+    width: 0%;
+  }
+  100% {
+    width: 100%;
+  }
+}
+
+.animate-wave-slow {
+  animation: naviq-wave-slow 12s linear infinite;
+}
+
+.animate-wave-mid {
+  animation: naviq-wave-fast 8.5s linear infinite;
+}
+
+.animate-wave-front {
+  animation: naviq-wave-slow 6.5s linear infinite;
+}
+
+.animate-boat-bob {
+  animation: naviq-boat-bob 2.8s ease-in-out infinite;
+  transform-origin: center bottom;
+}
+
+.animate-sonar {
+  animation: naviq-sonar 2.1s ease-out infinite;
+}
+
+.animate-naviq-progress {
+  animation: naviq-progress 2.1s ease-out forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-wave-slow,
+  .animate-wave-mid,
+  .animate-wave-front,
+  .animate-boat-bob,
+  .animate-sonar,
+  .animate-naviq-progress {
+    animation: none;
+  }
+}

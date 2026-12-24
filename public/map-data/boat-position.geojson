@@ -1,0 +1,18 @@
+{
+  "type": "FeatureCollection",
+  "name": "boat-position-demo",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "boat_id": "SEN-07",
+        "name": "SEN-07 (Demo Position)",
+        "connection_status": "ONLINE",
+        "mode": "MANUAL",
+        "is_simulated": true,
+        "disclaimer": "DEMO DATA — Simulated GPS position, not a live vessel fix."
+      },
+      "geometry": { "type": "Point", "coordinates": [76.7832, 8.6336] }
+    }
+  ]
+}

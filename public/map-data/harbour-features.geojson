@@ -1,0 +1,32 @@
+{
+  "type": "FeatureCollection",
+  "name": "harbour-features-demo",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "pt-harbour-entrance",
+        "name": "Muthalappozhi Harbour Entrance",
+        "category": "HARBOUR",
+        "short_label": "Harbour Gate",
+        "description": "Approximate reference location of Muthalappozhi Harbour mouth.",
+        "is_simulated": false,
+        "disclaimer": "Reference marker only — not a surveyed channel centreline."
+      },
+      "geometry": { "type": "Point", "coordinates": [76.7876, 8.6335] }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "pt-west-fishing",
+        "name": "West Fishing Ground (Demo)",
+        "category": "HARBOUR",
+        "short_label": "Fishing Zone (Demo)",
+        "description": "Simulated offshore destination for route planning demo.",
+        "is_simulated": true,
+        "disclaimer": "DEMO DATA — Not for real marine navigation."
+      },
+      "geometry": { "type": "Point", "coordinates": [76.7625, 8.6365] }
+    }
+  ]
+}

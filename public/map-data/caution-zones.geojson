@@ -1,0 +1,36 @@
+{
+  "type": "FeatureCollection",
+  "name": "caution-zones-demo",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "caution-south-swell",
+        "name": "Simulated South Swell Caution",
+        "category": "CAUTION",
+        "short_label": "BE CAREFUL",
+        "is_simulated": true,
+        "disclaimer": "DEMO DATA — Simulated overlay only."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[76.7740, 8.6288], [76.7812, 8.6284], [76.7824, 8.6316], [76.7752, 8.6318], [76.7740, 8.6288]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "id": "caution-north-outer",
+        "name": "Simulated Outer Approach Caution",
+        "category": "CAUTION",
+        "short_label": "BE CAREFUL",
+        "is_simulated": true,
+        "disclaimer": "DEMO DATA — Simulated overlay only."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[76.7748, 8.6384], [76.7805, 8.6382], [76.7809, 8.6421], [76.7754, 8.6423], [76.7748, 8.6384]]]
+      }
+    }
+  ]
+}
